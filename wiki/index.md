@@ -53,6 +53,14 @@ updated: 2026-10-06
 - [[Staddon 2026 (Isotropic FNO)]] — radially-binned spectral kernel $R(|\mathbf{k}|)$; SO(d)-equivariant FNO; ~16x (2D) / ~96x (3D) parameter reduction; right symmetry for the comoving real-space surrogate
 - [[Shi et al 2025 (SirenFNO)]] — SIREN hypernetwork *generates* the Fourier kernel for all modes (no truncation); constant, resolution-independent parameter count; directly targets the FNO low-frequency bias; CP/TT/Tucker kernel decompositions
 - [[Pérez Cuadrado et al 2025 (WHNO)]] — replaces Fourier with the **Walsh–Hadamard transform** (global rectangular step-wave basis); no Gibbs on discontinuous fields; same $O(n\log n)$, no trig; **FNO+WHNO ensemble beats either alone** on all 7 configs; the untried step-function basis for bubble walls
+- [[Tripura & Chakraborty 2022 (WNO)]] — wavelet neural operator; wavelet-domain kernel with localized and global basis; the wavelet member of the basis family (abstract-level, low confidence)
+- [[Qin et al 2024 (Local-FNO Microclimate)]] — windowed Local-FNO with patch overlap for high-resolution 3D fields; closest published analogue to the thesis's windowed local branch
+- [[Liu-Schiaffini et al 2024 (Localized Kernels)]] — local integral and differential kernels added to FNO; global Fourier operations over-smooth (abstract-level, low confidence)
+
+### Operator & Field Emulators in Astro / Cosmology (search pass 2026-10-28)
+- [[Rost et al 2025 (FNO Radiative Transfer)]] — FNO + U-Net surrogate for 3D radiative transfer; reported >100× speed-up, <3% error; nearest astrophysics precedent for U-FNO-style hybrids
+- [[van de Bor et al 2025 (Grackle DeepONet)]] — DeepONet emulator of the Grackle chemistry solver; flags instability over iterative steps, the same failure the rhizome rollout addresses
+- [[Posture et al 2025 (CosmoUiT)]] — ViT–U-Net field-level 21cm emulator (JCAP 2025); the small-scale benchmark the thesis's k > 1 weakness is measured against
 
 ### 21 cm Forecasts & Reionization (recent arXiv digest, May 2026)
 - [[Worku et al 2026 (PMFs 21cm Forecasts)]] — `zeus21` extended with primordial magnetic field contribution to $P_\text{lin}(k)$; HERA/SKA forecasts; example of modular new-physics priors on the forward model

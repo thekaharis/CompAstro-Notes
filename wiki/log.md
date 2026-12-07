@@ -10,6 +10,20 @@ updated: 2026-10-17
 
 ---
 
+## [2026-10-28] ingest | Operator-emulator literature pass (abstract-level)
+
+**Sources**: arXiv 2205.02191, 2411.11348, 2402.16845, 2511.08219, 2503.10736, 2510.01121. Found via web search only; no PDFs in `.raw/`, full texts not read.
+
+**Created**: [[Tripura & Chakraborty 2022 (WNO)]], [[Qin et al 2024 (Local-FNO Microclimate)]], [[Liu-Schiaffini et al 2024 (Localized Kernels)]], [[Rost et al 2025 (FNO Radiative Transfer)]], [[van de Bor et al 2025 (Grackle DeepONet)]], [[Posture et al 2025 (CosmoUiT)]]. All `confidence: low`, `status: seed`.
+
+**Updated**: index (Neural Operator Architectures, new astro-emulators subsection).
+
+**Not added**: 2503.11261, 2509.05096, 2508.13261 (non-operator NN emulators); 2503.05598 (general neural-operator review).
+
+**Open**: Author first names for Qin, van de Bor, Posture not verified. The WHNO page lists "M. Pérez Cuadrado et al."; the arXiv search summary listed Cavallazzi, Pérez Cuadrado, Pinelli for 2511.07347, so the author order needs checking. Not edited.
+
+---
+
 ## [2026-10-17] update | Rhizome: two-level model with random T
 
 **Sources**: `rhizome-neural-operator` (`94639f4` random rollout lengths incl. two-level, `658e0a6` rollout diagnostic) — runs `runs/rhizome_mf2d_w64_structured_all_unetC{,_pw0.03_px0.03}_Trand3-6{,_both}/` and the cancelled `..._Trand2-6/`, `runs/eval3d/rollout_diagnostic_two_level{,_randT,_randT_both}/`, `runs/eval3d/native_cyl/`.
